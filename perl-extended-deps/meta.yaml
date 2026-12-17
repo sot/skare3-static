@@ -20,15 +20,13 @@ requirements:
    - pkg-config
    - libpng
    - xtime
-   - gsl
+   - gsl 2.7.*
    - openssl
-   - blas
-   - mkl_fft
    - yaml
-   - zlib ==1.3.1
-   - libzlib ==1.3.1
+   - zlib
+   - libzlib
    - zip
-   - cfitsio
+   - cfitsio 4.5.0.*
   run:
    - perl
    - perl-app-cpanminus
@@ -39,8 +37,6 @@ requirements:
    - xtime
    - gsl
    - openssl
-   - blas
-   - mkl_fft
    - yaml
    - expat
    - zlib
@@ -48,7 +44,7 @@ requirements:
    - zip
    - cfitsio
 build:
-   number: 3
+   number: 4
 
 
 
